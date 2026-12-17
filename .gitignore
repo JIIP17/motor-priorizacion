@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Entornos
+.venv/
+venv/
+env/
+.env
+!.env.example
+
+# Datos y salidas (se regeneran con run.py)
+datos/sinteticos/
+salidas/
+*.csv
+*.parquet
+*.pkl
+*.xlsx
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
